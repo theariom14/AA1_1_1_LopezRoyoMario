@@ -1,4 +1,4 @@
-## <center> AA1_1_1_LópezRoyoMario </center>
+<h1>AA1_1_1_LópezRoyoMario</h1>
 Computadors 
 
 Per què la GPU té més facilitat per a renderitzar gràfics que la CPU?  
