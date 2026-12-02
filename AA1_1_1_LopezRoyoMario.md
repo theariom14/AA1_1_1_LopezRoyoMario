@@ -1,10 +1,5 @@
-Aquesta activitat engloba variacions dels exercicis vistos a classe. A l’apartat de control de versions es demana documentar l’activitat mitjançant el llenguatge markdown. Entrega un fitxer en format .md amb la resolució dels exercicis per a optar al 100% de la nota. Entrega-ho en format .pdf per a optar al 85% de la nota. 
 
- 
-
-Rúbrica d’avaluació: 
-
-AA1.1.1 - Rúbrica 
+## AA1_1_1_LópezRoyoMario
 
 Computadors 
 
