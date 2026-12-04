@@ -21,12 +21,12 @@ Fitxer 2 (/proc/cpuinfo): Mostra la informació del processador.
 
 ### Per què els sistemes operatius més utilitzats en servidors, consoles i dispositius incrustats estan basats en sistemes operatius de codi obert?
 
-[Escriu aquí la teva resposta...]
+Perquè són gratuïts, també com són de codi obert ho poden modificar i treure tot el que no vulguin per a adaptar-se exactament al que els sigui necessari. Finalment també perquè és molt més segur.
 
 ### Busca a distrowatch una distribució que et cridi l’atenció. Explica alguna de les seves característiques i mostra alguna captura.
 
-[Escriu aquí la distribució, les característiques i afegeix la captura amb `![Descripció](ruta_o_url)`]
-
+CapivaraOS té tres edicions d'escriptori: Marsh amb 'KDE Plasma', Snout amb 'Gnome' i Pup amb 'Xfce' i una variant per a servidor domèstic 'HERD'.
+<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/910e52b9-46d1-4098-9633-bcba8f032446" />
 
 
 ## C. Llicències de programari
