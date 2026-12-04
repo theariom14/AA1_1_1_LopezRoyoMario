@@ -1,17 +1,17 @@
 <h1>AA1_1_1_LópezRoyoMario</h1>
-<h3>Computadors</h3>
+<h3>Computadors:</h3>
 
 Per què la GPU té més facilitat per a renderitzar gràfics que la CPU?  
 
 Instal·la el paquet fastfetch a una màquina virtual i mostra una captura de pantalla amb un exemple d’ús. Indica 2 fitxers que utilitza el paquet per consultar informació de l’ordinador. 
 
-Sistemes operatius 
+<h3>Sistemes operatius:</h3>
 
 Per què els sistemes operatius més utilitzats en servidors, consoles i dispositius incrustats estan basats en sistemes operatius de codi obert? 
 
 Busca a distrowatch una distribució que et cridi l’atenció. Explica alguna de les seves característiques i mostra alguna captura. 
 
-Llicències de programari 
+<h3>Llicències de programari:</h3>
 
 Busca el repositori oficial d’un programa de codi obert i completa: 
 
@@ -25,7 +25,7 @@ Explica quina diferència hi hauria si aquest programa fos propietari.
 
 Quins punts engloba la filosofia del free software que hem vist a classe? 
 
-Comandes Bash 
+<h3>Comandes Bash:</h3>
 
 Fes un script amb “nano” anomenat “text2coloredascii.sh” i completa’l amb les següents instruccions: 
 
