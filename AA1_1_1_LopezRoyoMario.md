@@ -51,8 +51,13 @@ Si fos programari propietari, no hi hauria accés lliure al codi font per veure 
 
 #### Quins punts engloba la filosofia del free software que hem vist a classe?
 
-[Escriu aquí la resposta]
+Llibertat 0: Executar el programa com es vulgui.
 
+Llibertat 1: Analitzar com funciona el programa i modificar-lo perquè faci el que es vulgui, modificant el codi font.
+
+Llibertat 2: Redistribuir còpies per ajudar a altres.
+
+Llibertat 3: Distribuir còpies de les versions modificades a tercers.
 
 
 ## D. Comandes Bash
