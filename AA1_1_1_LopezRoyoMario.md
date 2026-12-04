@@ -40,15 +40,14 @@ https://www.blender.org/
 
 #### Quina llicència utilitza i en què consisteix.
 
-Utilitza la llicència GPLv3. Basicament, es una llicència de codi obert amb copyleft que permet utilitzar, modificar i distribuir el programa lliurement. Però totes les versions modificades que es distribueixin han de mantenir la mateixa llibertat amb el codi font tenint la mateixa llicència.
+Utilitza la llicència GPLv3. Basicament, es una llicència de codi obert amb copyleft. que permet utilitzar, modificar i distribuir el programa lliurement. Però totes les versions modificades que es distribueixin han de mantenir la mateixa llibertat amb el codi font tenint la mateixa llicència.
 
 #### Podries modificar el seu codi font? Per què?
-
-[Escriu aquí la resposta]
+Sí, perquè el seu codi font és públic i la seva llicència ho permet.
 
 #### Explica quina diferència hi hauria si aquest programa fos propietari.
 
-[Escriu aquí la resposta]
+Si fos programari propietari, no hi hauria accés lliure al codi font per veure com funciona i modificar-lo.
 
 #### Quins punts engloba la filosofia del free software que hem vist a classe?
 
