@@ -69,3 +69,5 @@ https://aws.amazon.com/es/compare/the-difference-between-gpus-cpus/
 https://distrowatch.com/table.php?distribution=capivaraos
 
 https://docs.blender.org/manual/es/2.91/getting_started/about/license.html
+
+https://docs.blender.org/manual/es/2.91/getting_started/about/license.html
