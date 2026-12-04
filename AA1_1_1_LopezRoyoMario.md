@@ -10,7 +10,6 @@ La CPU té més facilitats perquè està dissenyada per gestionar operacions gen
 
 <img width="1274" height="559" alt="Screenshot 2026-12-04 204350" src="https://github.com/user-attachments/assets/31bdf8dc-c747-498c-b90a-0a8d825f5229" />
 
-
 Fitxer 1 (/etc/os-release): Mostra el nom i la versió del sistema operatiu.
 
 Fitxer 2 (/proc/cpuinfo): Mostra la informació del processador.
