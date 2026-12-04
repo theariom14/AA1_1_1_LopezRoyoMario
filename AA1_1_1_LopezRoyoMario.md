@@ -34,6 +34,7 @@ CapivaraOS té tres edicions d'escriptori: Marsh amb 'KDE Plasma', Snout amb 'Gn
 ### Busca el repositori oficial d’un programa de codi obert i completa:
 
 #### Mostra el programa i l’enllaç al seu repositori.
+<img width="3840" height="3140" alt="image" src="https://github.com/user-attachments/assets/9e3797a9-8ec7-4ea9-97c9-02bf0c5a5199" />
 
 https://www.blender.org/
 
