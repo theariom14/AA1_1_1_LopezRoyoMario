@@ -1,59 +1,63 @@
-<h1>AA1_1_1_LópezRoyoMario</h1>
-<h3>A. Computadors:</h3>
+# AA1_1_1_LópezRoyoMario
 
-<h4>1. Per què la GPU té més facilitat per a renderitzar gràfics que la CPU?</h4>
-La CPU té més facilitats perquè esta disenyada per gestionar operacions generals i complexes, amb pocs nuclis però més eficients. En canvi la GPU té molts més nuclis (però menys potents) que serveixen per dividir tasques més grans i repetitives en operacions petites que es poden executar alhora.
+## A. Computadors
 
-<h4>2. Instal·la el paquet fastfetch a una màquina virtual i mostra una captura de pantalla amb un exemple d’ús.
- Indica 2 fitxers que utilitza el paquet per consultar informació de l’ordinador.</h4>
- <img width="1274" height="559" alt="image" src="https://github.com/user-attachments/assets/463327f2-1a3d-41d5-8489-a3394f987b32" />
-Fitxer 1: /etc/os-release: mostra el nom i la versió del sistema operatiu.
-<br>
-Fitxer 2: /proc/cpuinfo: mostra la informació del processador.
+### 1. Per què la GPU té més facilitat per a renderitzar gràfics que la CPU?
 
-<h3>B. Sistemes operatius:</h3>
+La CPU té més facilitats perquè està dissenyada per gestionar operacions generals i complexes, amb pocs nuclis però més eficients. En canvi, la GPU té molts més nuclis (però menys potents) que serveixen per dividir tasques més grans i repetitives en operacions petites que es poden executar alhora.
 
-<h4>Per què els sistemes operatius més utilitzats en servidors, consoles i dispositius incrustats estan basats en sistemes operatius de codi obert?</h4>
+### 2. Instal·la el paquet fastfetch a una màquina virtual i mostra una captura de pantalla amb un exemple d’ús. Indica 2 fitxers que utilitza el paquet per consultar informació de l’ordinador.
 
-<h4>Busca a distrowatch una distribució que et cridi l’atenció. Explica alguna de les seves característiques i mostra alguna captura.</h4>
+<img width="1274" height="559" alt="Screenshot 2026-12-04 204350" src="https://github.com/user-attachments/assets/31bdf8dc-c747-498c-b90a-0a8d825f5229" />
 
-<h3>C. Llicències de programari:</h3>
 
-<h4>Busca el repositori oficial d’un programa de codi obert i completa:</h4>
+Fitxer 1 (/etc/os-release): Mostra el nom i la versió del sistema operatiu.
 
-<h4>Mostra el programa i l’enllaç al seu repositori.</h4>
+Fitxer 2 (/proc/cpuinfo): Mostra la informació del processador.
 
-<h4>Quina llicència utilitza i en què consisteix.</h4>
 
-<h4>Podries modificar el seu codi font? Per què?</h4>
 
-<h4>Explica quina diferència hi hauria si aquest programa fos propietari.</h4>
+## B. Sistemes operatius
 
-<h4>Quins punts engloba la filosofia del free software que hem vist a classe?</h4>
+### Per què els sistemes operatius més utilitzats en servidors, consoles i dispositius incrustats estan basats en sistemes operatius de codi obert?
 
-<h3>D. Comandes Bash:</h3>
+[Escriu aquí la teva resposta...]
 
-<h4>Fes un script amb “nano” anomenat “text2coloredascii.sh” i completa’l amb les següents instruccions:</h4>
+### Busca a distrowatch una distribució que et cridi l’atenció. Explica alguna de les seves característiques i mostra alguna captura.
 
-<h4>Es dona la benvinguda a l’usuari utilitzant les comandes echo i whoami.</h4>
+[Escriu aquí la distribució, les característiques i afegeix la captura amb `![Descripció](ruta_o_url)`]
 
-<h4>Es llegeix el contingut del fitxer “missatge.txt” i es mostra per pantalla utilitzant la comanda figlet i lolcat.</h4>
 
- 
-Figura1: Resultat apartat
 
-Nota: Es necessiten tenir instal·lats els paquets figlet i lolcat. 
+## C. Llicències de programari
 
-Investiga com pots mostrar diferents colors utilitzant la comanda echo i explica cada paràmetre que has utilitzat. 
+### Busca el repositori oficial d’un programa de codi obert i completa:
 
-Mostra captures de pantalla amb diferents colors. 
+#### Mostra el programa i l’enllaç al seu repositori.
 
-<h3>E. Control de versions:</h3>
+[Escriu aquí el programa i l'enllaç]
 
-Utilització de llenguatge markdown per a elaborar documentació tècnica (sintaxi correcta per als títols, subtítols, imatges i exemples de codi). 
+#### Quina llicència utilitza i en què consisteix.
 
- 
+[Escriu aquí la llicència i en què consisteix]
 
-Bibliografia:
-1. https://aws.amazon.com/es/compare/the-difference-between-gpus-cpus/
-2. 
+#### Podries modificar el seu codi font? Per què?
+
+[Escriu aquí la resposta]
+
+#### Explica quina diferència hi hauria si aquest programa fos propietari.
+
+[Escriu aquí la resposta]
+
+#### Quins punts engloba la filosofia del free software que hem vist a classe?
+
+[Escriu aquí la resposta]
+
+
+
+## D. Comandes Bash
+
+### Fes un script amb “nano” anomenat “text2coloredascii.sh” i completa’l amb les següents instruccions:
+
+* Es dona la benvinguda a l’usuari utilitzant les comandes `echo` i `whoami`.
+* Es llegeix el contingut del fitxer “missatge.txt” i es mostra per pantalla utilitzant la comanda `figlet` i `lolcat`.
