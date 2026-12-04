@@ -8,7 +8,7 @@ La CPU té més facilitats perquè està dissenyada per gestionar operacions gen
 
 ### 2. Instal·la el paquet fastfetch a una màquina virtual i mostra una captura de pantalla amb un exemple d’ús. Indica 2 fitxers que utilitza el paquet per consultar informació de l’ordinador.
 
-<img width="1274" height="559" alt="Screenshot 2026-12-04 204350" src="https://github.com/user-attachments/assets/31bdf8dc-c747-498c-b90a-0a8d825f5229" />
+<img width="637" height="279" alt="Screenshot 2026-12-04 204350" src="https://github.com/user-attachments/assets/31bdf8dc-c747-498c-b90a-0a8d825f5229" />
 
 Fitxer 1 (/etc/os-release): Mostra el nom i la versió del sistema operatiu.
 
