@@ -8,6 +8,7 @@ La CPU té més facilitats perquè esta disenyada per gestionar operacions gener
  Indica 2 fitxers que utilitza el paquet per consultar informació de l’ordinador.</h4>
  <img width="1274" height="559" alt="image" src="https://github.com/user-attachments/assets/463327f2-1a3d-41d5-8489-a3394f987b32" />
 Fitxer 1: /etc/os-release: mostra el nom i la versió del sistema operatiu.
+<br>
 Fitxer 2: /proc/cpuinfo: mostra la informació del processador.
 
 <h3>B. Sistemes operatius:</h3>
