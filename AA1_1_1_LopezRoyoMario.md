@@ -61,3 +61,7 @@ https://www.blender.org/
 
 * Es dona la benvinguda a l’usuari utilitzant les comandes echo i whoami.
 * Es llegeix el contingut del fitxer “missatge.txt” i es mostra per pantalla utilitzant la comanda figlet i lolcat.
+
+
+## Bibliografia:
+https://docs.blender.org/manual/es/2.91/getting_started/about/license.html
