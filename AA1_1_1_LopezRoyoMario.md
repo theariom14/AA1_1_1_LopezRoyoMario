@@ -1,8 +1,8 @@
 <h1>AA1_1_1_LópezRoyoMario</h1>
 <h3>Computadors:</h3>
 
-Per què la GPU té més facilitat per a renderitzar gràfics que la CPU?  
-
+<h4>Per què la GPU té més facilitat per a renderitzar gràfics que la CPU?</h4>
+La CPU està dissenyada per executar instruccions de forma més seqüencial i gestionar tasques generals i complexes del sistema, amb pocs nuclis però molt versàtils. En canvi, la GPU està pensada per a la computació en paral·lel, amb molts nuclis especialitzats en dividir tasques grans i repetitives en moltes operacions petites que es poden executar alhora.
 Instal·la el paquet fastfetch a una màquina virtual i mostra una captura de pantalla amb un exemple d’ús. Indica 2 fitxers que utilitza el paquet per consultar informació de l’ordinador. 
 
 <h3>Sistemes operatius:</h3>
