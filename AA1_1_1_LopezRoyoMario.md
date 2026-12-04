@@ -47,7 +47,7 @@ Sí, perquè el seu codi font és públic i la seva llicència ho permet.
 
 #### Explica quina diferència hi hauria si aquest programa fos propietari.
 
-Si fos programari propietari, no hi hauria accés lliure al codi font per veure com funciona i modificar-lo.
+Si fos programari propietari, no hi hauria accés lliure al codi font per veure com funciona i modificar-lo. També hi hauria llicències comercials amb les seves condicions i molt probablement una subscripció de pagament.
 
 #### Quins punts engloba la filosofia del free software que hem vist a classe?
 
