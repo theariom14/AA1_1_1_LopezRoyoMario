@@ -25,8 +25,9 @@ Perquè són gratuïts, també com són de codi obert ho poden modificar i treur
 
 ### Busca a distrowatch una distribució que et cridi l’atenció. Explica alguna de les seves característiques i mostra alguna captura.
 
-CapivaraOS té tres edicions d'escriptori: Marsh amb 'KDE Plasma', Snout amb 'Gnome' i Pup amb 'Xfce' i una variant per a servidor domèstic 'HERD'.
-<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/910e52b9-46d1-4098-9633-bcba8f032446" />
+CapivaraOS té tres edicions d'escriptori: Marsh amb 'KDE Plasma', Snout amb 'Gnome(utilitzada també per Ubuntu)' i Pup amb 'Xfce (utilitzada també per Xubuntu)' i una variant per a servidor domèstic 'HERD'.
+<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/9518b25d-95a5-4a37-a42f-2ae903d11e96" />
+
 
 
 ## C. Llicències de programari
@@ -35,7 +36,7 @@ CapivaraOS té tres edicions d'escriptori: Marsh amb 'KDE Plasma', Snout amb 'Gn
 
 #### Mostra el programa i l’enllaç al seu repositori.
 
-[Escriu aquí el programa i l'enllaç]
+https://www.blender.org/
 
 #### Quina llicència utilitza i en què consisteix.
 
@@ -59,5 +60,5 @@ CapivaraOS té tres edicions d'escriptori: Marsh amb 'KDE Plasma', Snout amb 'Gn
 
 ### Fes un script amb “nano” anomenat “text2coloredascii.sh” i completa’l amb les següents instruccions:
 
-* Es dona la benvinguda a l’usuari utilitzant les comandes `echo` i `whoami`.
-* Es llegeix el contingut del fitxer “missatge.txt” i es mostra per pantalla utilitzant la comanda `figlet` i `lolcat`.
+* Es dona la benvinguda a l’usuari utilitzant les comandes echo i whoami.
+* Es llegeix el contingut del fitxer “missatge.txt” i es mostra per pantalla utilitzant la comanda figlet i lolcat.
