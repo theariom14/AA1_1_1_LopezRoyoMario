@@ -40,7 +40,7 @@ https://www.blender.org/
 
 #### Quina llicència utilitza i en què consisteix.
 
-Utilitza la llicència GPLv3. És una llicència de codi obert amb copyleft que permet utilitzar, modificar i distribuir el programa lliurement. Però totes les versions modificades que es distribueixin han de mantenir la mateixa llibertat i el codi font amb la mateixa llicència.
+Utilitza la llicència GPLv3. Basicament, es una llicència de codi obert amb copyleft que permet utilitzar, modificar i distribuir el programa lliurement. Però totes les versions modificades que es distribueixin han de mantenir la mateixa llibertat amb el codi font tenint la mateixa llicència.
 
 #### Podries modificar el seu codi font? Per què?
 
