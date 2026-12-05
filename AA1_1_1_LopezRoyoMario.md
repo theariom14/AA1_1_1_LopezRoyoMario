@@ -60,14 +60,6 @@ Llibertat 2: Redistribuir còpies per ajudar a altres.
 Llibertat 3: Distribuir còpies de les versions modificades a tercers.
 
 
-## D. Comandes Bash
-
-### Fes un script amb “nano” anomenat “text2coloredascii.sh” i completa’l amb les següents instruccions:
-
-* Es dona la benvinguda a l’usuari utilitzant les comandes echo i whoami.
-* Es llegeix el contingut del fitxer “missatge.txt” i es mostra per pantalla utilitzant la comanda figlet i lolcat.
-
-
 ## Bibliografia:
 https://aws.amazon.com/es/compare/the-difference-between-gpus-cpus/
 
